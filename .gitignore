@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+google_vision_model/
+
+# Env files
+.env
+.env.*
+
+# Streamlit cache and temporary
+.streamlit/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Service account / credentials (do NOT commit keys)
+service-account*.json
+*service-account*.json
+credentials.json
+google-credentials.json
+
+# Other
+.coverage
+.pytest_cache/
+
+# Keep node_modules out if present
+node_modules/
